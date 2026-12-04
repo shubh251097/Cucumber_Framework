@@ -1,0 +1,11 @@
+<extentreports>
+  <configuration>
+    <theme>standard</theme>
+    <encoding>utf-8</encoding>
+    <protocol>https</protocol>
+    <timelineEnabled>true</timelineEnabled>
+    <documentTitle>Sociolla QA Automation Report</documentTitle>
+    <reportName>Cucumber Test Execution Report</reportName>
+    <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+  </configuration>
+</extentreports>

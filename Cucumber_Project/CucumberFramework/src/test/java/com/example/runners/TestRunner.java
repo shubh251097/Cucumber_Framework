@@ -1,0 +1,23 @@
+
+package com.example.runners;
+
+import org.junit.runner.RunWith;
+
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+
+@SuppressWarnings("deprecation")
+@RunWith(Cucumber.class)
+
+@CucumberOptions(features = "src/test/resources/features",
+
+		glue = { "com.example.stepdefinitions", "com.example.hooks" },
+
+		plugin = { "pretty", "html:target/cucumber-reports.html", "json:target/cucumber.json",
+				"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:" },
+
+		monochrome = true)
+
+public class TestRunner {
+
+}

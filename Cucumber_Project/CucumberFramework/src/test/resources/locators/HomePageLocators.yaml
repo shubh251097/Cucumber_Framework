@@ -1,0 +1,21 @@
+
+
+addToCartButton:
+  type: "id"
+  value: "add-to-cart-sauce-labs-backpack"
+
+productToBeSelected:
+  type: "xpath"
+  value: "//div[@class='inventory_item_name']"
+
+cartIconOnTheTop:
+  type: "id"
+  value: "shopping_cart_container"
+
+productNameVisibleUnderCart:
+  type: "xpath"
+  value: "//div[@class='cart_item']//div[@class='inventory_item_name']"
+
+
+   
+ 
